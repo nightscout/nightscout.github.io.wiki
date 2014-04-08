@@ -20,7 +20,9 @@ The main steps are:
 
 EXTRAPOLATION:
 
-Extrapolation in math is the process of finding a value beyond a set of given values. You most often have to use extrapolation when you have to find the next values in a sequence.  Extrapolation techniques have a higher probability of success in short time horizons and in a stable model.  We thus are limited to how far into the future we can predict blood glucose values. Also the better you manage your carb counting and insulin the better the predictions will be as this creates a less volatile system.
+Extrapolation in math is the process of finding a value beyond a set of given values. You most often have to use extrapolation when you have to find the relationship of values or next values in a sequence.  Extrapolation techniques have a higher probability of success in short time horizons and in a stable model.  We thus are limited to how far into the future we can predict blood glucose values. Also the better you manage your carb counting and insulin the better the predictions will be as this creates a less volatile system.  One key to extrapolation is to know your error rate. Data smoothing and filtering can also be used:
+
+http://www.mathworks.com/help/curvefit/smoothing-data.html
 
 
 
