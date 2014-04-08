@@ -1,3 +1,5 @@
+FORECASTING:
+
 Here is a link to a great article on the principals for forecasting
 http://repository.upenn.edu/cgi/viewcontent.cgi?article=1146&context=marketing_papers
 
@@ -15,6 +17,9 @@ The main steps are:
 
 6. Test the forecasts in the real world and then share the forecasts
 
+
+EXTRAPOLOATION:
+Extrapolation in math is the process of finding a value beyond a set of given values. You most often have to use extrapolation when you have to find the next values in a sequence.  Extrapolation techniques have a higher probability of success in short time horizons.
 
 
 
