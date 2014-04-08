@@ -1,0 +1,22 @@
+Here is a link to a great article on the principals for forecasting
+http://repository.upenn.edu/cgi/viewcontent.cgi?article=1146&context=marketing_papers
+
+The main steps are:
+
+1. Formulate the problem or question. Also decide what is the degree of accuracy needed? For example, do you want to land on the Apollo 11 on dark side of the moon or land on a 8x8 foot piece of a specific rock inside a specific crater. What does success look like?
+
+2. Obtain information.  It could be judgemental (ie. expert opinions) or statistical (ie.data based) etc.
+
+3. Select the best method of forecasting based on number 2 in the CGM case it is the Autoagressive model. 
+
+4. Implement the method
+
+5. Evaluate the method (does it hold true? and under what conditions/thresholds) Test it or model it and also calculate maximum likelihood.
+
+6. Test the forecasts in the real world and then share the forecasts
+
+
+
+
+
+
