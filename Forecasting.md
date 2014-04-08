@@ -18,7 +18,7 @@ The main steps are:
 6. Test the forecasts in the real world and then share the forecasts
 
 
-EXTRAPOLOATION:
+EXTRAPOLATION:
 
 Extrapolation in math is the process of finding a value beyond a set of given values. You most often have to use extrapolation when you have to find the next values in a sequence.  Extrapolation techniques have a higher probability of success in short time horizons.
 
