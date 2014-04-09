@@ -1,9 +1,7 @@
 FORECASTING:
 
-Here is a link to a great article on the principals for forecasting
-http://repository.upenn.edu/cgi/viewcontent.cgi?article=1146&context=marketing_papers
 
-The main steps are:
+The main steps of forecasting are:
 
 1. Formulate the problem or question. Also decide what is the degree of accuracy needed? For example, do you want to land the Apollo 11 on dark side of the moon or land on a 8x8 foot piece of a specific rock inside a specific crater. What does success look like?
 
@@ -25,6 +23,7 @@ Extrapolation in math is the process of finding a value beyond a set of given va
 http://www.mathworks.com/help/curvefit/smoothing-data.html
 
 
-
+Here is a link to a great article on the principals for forecasting
+http://repository.upenn.edu/cgi/viewcontent.cgi?article=1146&context=marketing_papers
 
 
