@@ -4,5 +4,5 @@ and use a connection string like the following:
 "url": "mongodb://adminuser:adminpassword@mydbacct.mongolab.com:port/dbname"
 
 2. Need socket.io and mongodb then type:
-npm install mongodb
-npm install socket.io
+* npm install mongodb
+* npm install socket.io
