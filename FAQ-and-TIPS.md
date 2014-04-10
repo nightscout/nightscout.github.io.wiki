@@ -8,3 +8,6 @@ npm install mongodb   (even if you access mongodb remotely you will still need t
 
 `## 3. Need socket.io then type:`
 npm install socket.io
+
+`## 3. Getting an error about node-static then type:`
+npm install node-static
