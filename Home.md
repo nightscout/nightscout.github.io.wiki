@@ -1,4 +1,4 @@
-Welcome to the cgm wiki!
+Welcome to the cgm-remote-monitor wiki!
 
 [FAQ](https://github.com/rnpenguin/cgm-remote-monitor/wiki/FAQ-and-TIPS)
 
