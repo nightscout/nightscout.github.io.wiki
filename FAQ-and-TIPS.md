@@ -11,3 +11,6 @@ npm install socket.io
 
 `## 3. Getting an error about node-static then type:`
 npm install node-static
+
+`## 4. Wondering about connecting your android device to your dexcom:'
+Try a micro USB OTG to USB cable adapter
