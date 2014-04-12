@@ -1,4 +1,4 @@
-``Hi,
+Hi,
 I lost connection to mongolabs a few times which caused node to crash so I wanted node to auto restart node
 if this happens again. I decided to use a tool called forever to restart node if it crashes.  Here is how to implement it:
 ````
