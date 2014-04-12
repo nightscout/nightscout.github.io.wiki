@@ -1,10 +1,10 @@
-Hi,
+``Hi,
 I lost connection to mongolabs a few times which caused node to crash so I wanted node to auto restart node
 if this happens again. I decided to use a tool called forever to restart node if it crashes.  Here is how to implement it:
 ````
 These steps where tested with Linux.
-1. 1. At the command prompt type:  sudo npm install forever -g
-1. 2. Once it is installed type: forever start server.js
-1. 3. To see if it is running type:  forever list
+1. A. At the command prompt type:  sudo npm install forever -g
+1. B. Once it is installed type: forever start server.js
+1. C. To see if it is running type:  forever list
 
 The github respository for forever is: https://github.com/nodejitsu/forever  
