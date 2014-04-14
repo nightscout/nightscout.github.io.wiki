@@ -14,3 +14,5 @@ npm install node-static
 
 `## 4. Wondering about connecting your android device to your dexcom:`
 Try a micro USB OTG to USB cable adapter
+
+`## 5. If you don't get a bower directory under node_modules bower may not have installed ig so then type 'npm install bower' followed by 'bower install'
