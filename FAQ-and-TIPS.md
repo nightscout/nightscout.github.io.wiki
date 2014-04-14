@@ -7,7 +7,7 @@ and use a connection string like the following:
 npm install mongodb   (even if you access mongodb remotely you will still need the commands locally)
 
 `## 3. Need socket.io then type:`
-npm install socket.io
+npm install socket.io  (Due to things like repository issues you might need this manual install)
 
 `## 3. Getting an error about node-static then type:`
 npm install node-static
