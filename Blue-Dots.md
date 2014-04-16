@@ -1,1 +1,1 @@
-The blue dots are a prediction based from the 2 most recent readings using an auto-regressive second order model.  If you see a lot of blue you might not be picking up sensor readings.
+The blue dots are a prediction based on the 2 most recent readings using an auto-regressive second order model.  If you see a lot of blue you might not be picking up sensor readings.
