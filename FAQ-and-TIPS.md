@@ -46,7 +46,7 @@ The following was done from a Windows 8 machine.
 
 * c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
 
- * i.	Npm install bower<enter> or npm install -g bower (Now bower should install bower from Git Bash)
+ * i.	npm install bower<enter> If that doesn't work then: npm install -g bower (Now bower should install bower from Git Bash)
 
  *  ii.	Bower install<enter>
 
