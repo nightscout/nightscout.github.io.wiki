@@ -1,1 +1,2 @@
 I have had great results in Chrome and Safari. Internet Explorer and the browsers on Android tablets seem to work okay. Android is able to resize the screen a little bit better than the IPAD. Firefox does not seem to work yet. I believe firefox is having trouble with the date strings so for now it is best not to use firefox.
+Opera may cut off part of the bottom screen depending upon the device or version.
