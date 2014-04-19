@@ -1,0 +1,1 @@
+I have had great results in Chrome and Safari. Internet Explorer and the browsers on Android tablets seem to work okay.  Firefox does not seem to work yet. I believe firefox is having trouble with the date strings so for now it is best to not to use firefox.
