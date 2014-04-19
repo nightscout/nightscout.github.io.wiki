@@ -34,17 +34,15 @@ The following was done from a Windows 8 machine.
 
 *       b. Git – http://git-scm.com/
 
-4.  Using the program Git Bash that was just installed, navigate to the directory where you extracted the GitHub files.
+4.  Next you need to install the node files and dependencies called for in the package.json.  
 
-*  a. To change directories in Git Bash, use the command “cd” without the quotes followed by the directory name.  If there are spaces in the folder name you must use quotes around the name; e.g., cd “Program Files”
-
-*  b. Next you need to install the node files and dependencies called for in the package.json.  To do this, open Git Bash and type:
+*  a. To do this, open Git Bash to the root directory by right-clicking on the root directory, select Git Bash, then at the prompt type:
 
  *  i.	**npm install** <enter>
 
  *  ii.	**bower install** <enter>
 
-* c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
+* b.	If you get an error after typing “bower install<enter>” some users have reported have to type 
 
  * i.	**npm install bower**<enter>          If that doesn't work then: **npm install -g bower** (Now bower should install bower from Git Bash)
 
