@@ -7,3 +7,5 @@ Welcome to the cgm-remote-monitor wiki!
 [How to Set Node To Auto Restart If It Crashes](https://github.com/rnpenguin/cgm-remote-monitor/wiki/RESTART-NODE-AUTOMATICALLY)
 
 [What Do The Blue Dots Mean?](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Blue-Dots)
+
+[What Browsers Work Best](https://github.com/rnpenguin/cgm-remote-monitor/wiki/What-Browsers-Work-Best%3F)
