@@ -8,4 +8,4 @@ Welcome to the cgm-remote-monitor wiki!
 
 [What Do The Blue Dots Mean?](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Blue-Dots)
 
-[What Browsers Work Best](https://github.com/rnpenguin/cgm-remote-monitor/wiki/What-Browsers-Work-Best%3F)
+[What Browsers Work Best?](https://github.com/rnpenguin/cgm-remote-monitor/wiki/What-Browsers-Work-Best%3F)
