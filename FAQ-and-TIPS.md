@@ -23,36 +23,35 @@ Other notes: If you don't get a bower directory under node_modules: Bower may no
 A user's step-by-step guide for processes described above:
 
 The following was done from a Windows 8 machine.  
-1.  Download zipped project from GitHub cgm-remote-monitor
-https://github.com/rnpenguin/cgm-remote-monitor/archive/master.zip
+  
+1. Download zipped project from GitHub cgm-remote-monitor https://github.com/rnpenguin/cgm-remote-monitor/archive/master.zip
 
 2.  Extracted the archive to a folder on your computer.  
 
 3.  Downloaded node.js and Git (use default installation for both). These programs are used to install node.js, mongoDB, socket.io, etc into the site on your local machine.  These files are installed in the next step.
 
-        a. node.js – http://nodejs.org/
+      a. node.js – http://nodejs.org/
 
-        b. Git – http://git-scm.com/
+      b. Git – http://git-scm.com/
 
 4.  Using the program Git Bash that was just installed, navigate to the directory where you extracted the GitHub files.
 
-a. To change directories in Git Bash, use the command “cd” without the quotes followed by the directory name.  If there are spaces in the folder name you must use quotes around the name; e.g., cd “Program Files”
+*  a. To change directories in Git Bash, use the command “cd” without the quotes followed by the directory name.  If there are spaces in the folder name you must use quotes around the name; e.g., cd “Program Files”
 
-b. Next you need to install the node files and dependencies called for in the package.json.  To do this, open Git Bash and type:
+*  b. Next you need to install the node files and dependencies called for in the package.json.  To do this, open Git Bash and type:
 
-i.	npm install <enter>
+*  i.	npm install <enter>
 
-ii.	bower install <enter>
+*  ii.	bower install <enter>
 
-c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
+* c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
 
-i.	Npm install bower<enter> or npm install -g bower (Now bower should install bower from Git Bash)
+ * i.	Npm install bower<enter> or npm install -g bower (Now bower should install bower from Git Bash)
 
-ii.	Bower install<enter>
+*  ii.	Bower install<enter>
 
 5. Download and install WebMatrix -- http://www.microsoft.com/web/webmatrix/ 
 
 6. Open the folder with WebMatrix and modify the database_configuation.json to point to the stored CGM data.
 
 7. Using WebMatrix, publish it to your site.  WebMatrix will make sure you have all necessary files and that the upload site can support the architecture.  I published to Azure. 
-
