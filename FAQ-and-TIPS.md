@@ -29,16 +29,25 @@ https://github.com/rnpenguin/cgm-remote-monitor/archive/master.zip
 2.  Extracted the archive to a folder on your computer.  
 
 3.  Downloaded node.js and Git (use default installation for both). These programs are used to install node.js, mongoDB, socket.io, etc into the site on your local machine.  These files are installed in the next step.
+
         a. node.js – http://nodejs.org/
+
         b. Git – http://git-scm.com/
 
 4.  Using the program Git Bash that was just installed, navigate to the directory where you extracted the GitHub files.
+
 a. To change directories in Git Bash, use the command “cd” without the quotes followed by the directory name.  If there are spaces in the folder name you must use quotes around the name; e.g., cd “Program Files”
+
 b. Next you need to install the node files and dependencies called for in the package.json.  To do this, open Git Bash and type:
+
 i.	npm install <enter>
+
 ii.	bower install <enter>
+
 c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
+
 i.	Npm install bower<enter> or npm install -g bower (Now bower should install bower from Git Bash)
+
 ii.	Bower install<enter>
 
 5. Download and install WebMatrix -- http://www.microsoft.com/web/webmatrix/ 
