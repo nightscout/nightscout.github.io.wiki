@@ -42,7 +42,7 @@ The following was done from a Windows 8 machine.
 
  *  ii.	**bower install** <enter>
 
-* b.	If you get an error after typing “bower install<enter>” some users have reported have to type 
+* b.	If you get an error after typing “bower install<enter>” some users having reported have to type 
 
  * i.	**npm install bower**<enter>          If that doesn't work then: **npm install -g bower** (Now bower should install bower from Git Bash)
 
