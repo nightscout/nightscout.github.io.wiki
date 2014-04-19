@@ -40,15 +40,15 @@ The following was done from a Windows 8 machine.
 
 *  b. Next you need to install the node files and dependencies called for in the package.json.  To do this, open Git Bash and type:
 
- *  i.	npm install <enter>
+ *  i.	**npm install** <enter>
 
- *  ii.	bower install <enter>
+ *  ii.	**bower install** <enter>
 
 * c.	If you get an error after typing “bower install<enter>” some users have reported have to type 
 
- * i.	npm install bower<enter> If that doesn't work then: npm install -g bower (Now bower should install bower from Git Bash)
+ * i.	**npm install bower**<enter>          If that doesn't work then: **npm install -g bower** (Now bower should install bower from Git Bash)
 
- *  ii.	Bower install<enter>
+ *  ii.	**Bower install**<enter>
 
 5. Download and install WebMatrix -- http://www.microsoft.com/web/webmatrix/ 
 
