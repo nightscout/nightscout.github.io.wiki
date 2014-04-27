@@ -1,4 +1,4 @@
-You will need an internet connected android device to run the dexcom-uploader software on.  This device will connect to your dexcom receiver via a usb cable. The android device will upload your data to your mongodb database.  Your mongodb database must be internet connected and the same with your android device.  The below is a list of devices we have run the dexcom-uploader software on.  It should run on the majority of Android devices but we have tested it on the below devices.
+You will need an internet connected android device to run the dexcom-uploader software on.  This device will connect to your dexcom receiver via a usb cable. The android device will upload your data to your mongodb database.  Your mongodb database must be internet connected and the same with your android device.  The below is a list of devices we have run the dexcom-uploader software on.  It should run on the majority of android devices but we have tested it on the below devices.
 
 * Visual Land Android Tablet
 * Motorola Droid Razr M  (has an advantage as is more portable then a tablet)
