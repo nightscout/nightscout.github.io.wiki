@@ -1,5 +1,5 @@
 1. Dexcom receiver and sensor
-2. Android Tablet you can install an application on (now testing with other android devices)
+2. Android device you can install an application on (now testing with many android devices)
 3. Eclipse or another IDE with the free Android plugin ADT
 4. USB OTG cable to connect the Dexcom receiver to the Android device
 5. Hosting for node.js (you can also use a service like dnsexit to host at home over a cable modem etc)
