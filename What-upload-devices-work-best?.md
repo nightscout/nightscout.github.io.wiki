@@ -5,6 +5,7 @@ You will need an internet connected android device to run the dexcom-uploader so
 * Samsung Galaxy Tablet
 * Lenovo Miix 2
 * LG G2
+* Moto G
 
 If you want to test with other Android devices just make sure they have a mini usb port. Please test with other devices. It would be outstanding to see this run on the pebble smart watch or on other Android phones. However, we have not tested on any smart watches yet, this is just on the wish list.
 
