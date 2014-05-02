@@ -2,6 +2,8 @@ Welcome to the cgm-remote-monitor wiki!
 
 [Requirements](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Requirements)
 
+[The Quick Start Guide (Draft Version)](https://docs.google.com/document/d/1RP-0KAX0Z46iGmShBdygY7_vQN1d-xEgtK_dSsjCA20/edit?pli=1)
+
 [FAQ](https://github.com/rnpenguin/cgm-remote-monitor/wiki/FAQ-and-TIPS)
 
 [What Browsers Work Best?](https://github.com/rnpenguin/cgm-remote-monitor/wiki/What-Browsers-Work-Best%3F)
