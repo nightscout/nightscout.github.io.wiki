@@ -14,3 +14,6 @@ If you want to test with other Android devices just make sure they have a mini u
 PS.
 Some Android phones will need to be rooted.
 
+What devices have you confirmed not to work?
+
+*Sprint Samsung Galaxy S2
