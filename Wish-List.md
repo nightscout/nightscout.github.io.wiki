@@ -1,6 +1,6 @@
 ### WISH LIST:
 
-WISH LIST:
+
 ITEM ONE: We need just one device to carry...
 What about using a rasberry pi that takes the place of the dexcom receiver.  It could do all the dexcom receiver functions plus wifi war driving so that it can upload data to mongolabs wherever you go.  Why carry two devices, the receiver and a mobile phone. Why pay for a data plan?  Just some thoughts.
 http://en.wikipedia.org/wiki/Wardriving
