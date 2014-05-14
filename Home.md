@@ -16,3 +16,5 @@ Welcome to the cgm-remote-monitor wiki!
 
 [What Do The Blue Dots Mean?](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Blue-Dots)
 
+[Wish List](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Wish-List)
+
