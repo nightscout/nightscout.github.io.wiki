@@ -21,6 +21,10 @@ Try a micro USB OTG to USB cable adapter
 `## 5. Heard about getting your blood glucose on the pebble watch:`
 Check out this link https://github.com/jasoncalabrese/cgm-pebble
 
+`## 6. How can I see and change my data in mongodb, I would like to add finger sticks:`
+The Necroscope loves robomongo http://robomongo.org/
+
+
 Other notes: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install"
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////
