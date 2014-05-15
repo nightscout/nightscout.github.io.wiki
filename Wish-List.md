@@ -7,7 +7,16 @@ http://en.wikipedia.org/wiki/Wardriving
 http://www.youtube.com/watch?v=-yJvloXv0dc
 http://www.adafruit.com/products/1565
 You can war drive and  avoid all licensing costs with embedded linux on a raspberry.
-You can run android on a rasberry but I am not sure how stable it is. Node.js runs great
-on the rasberry. Lots of implications here.  There is also an arduino board effort.
+You can run android on a rasberry but I am not sure how stable it is. There is 
+an arduino board effort that is pretty far along.
 Bottom line we should aim for one device that is easy to use and inexpensive.  However, I am
 very grateful we have a solution now.  
+
+ITEM TWO:
+A nightscout raspberry pi bundle.
+I host node and mongodb at home. I don't like paying for hosting. It is complicated to setup. 
+I just decided to host my mongodb and node.js on the raspberry pi to keep electrical costs down.
+It would be cool to mass produce this setup.  Have a raspberry appliance that you plug into
+you home network and right off the bat and it gives you have everything you need for nightscout in the 
+cloud run through your own home wifi. You can get a rasberry pi for a one time cost of $35.00.  All
+we need is nightscout/linux bundle image for the raspberry.
