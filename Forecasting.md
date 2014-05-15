@@ -7,7 +7,7 @@ The main steps of forecasting are:
 
 2. Obtain information.  It could be judgmental (ie. doctor opinions) or statistical (ie. data based) etc.
 
-3. Select the best method of forecasting based on number 2 in the CGM case it is the Autoregressive model. 
+3. Select the best method of forecasting based on what you get in number 2 in the CGM case it is the Autoregressive model. 
 
 4. Implement the method.
 
