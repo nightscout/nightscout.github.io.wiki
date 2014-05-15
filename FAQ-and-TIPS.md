@@ -15,7 +15,8 @@ npm install node-static
 `## 4. Wondering about connecting your android device to your dexcom:`
 Try a micro USB OTG to USB cable adapter
 
-
+`## 5. Heard about getting your blood glucose on the pebble watch:`
+Check out this link https://github.com/jasoncalabrese/cgm-pebble
 
 Other notes: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install"
 
