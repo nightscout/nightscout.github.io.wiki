@@ -12,4 +12,4 @@
 
 
 
-Places we have hosted node.js are Azure, Heroku, Amazon, Digital Ocean and at home via dnsexit.  The Node application runs well on most operating systems such as windows 7, windows 8, Apple Os X 10 or greater  and Redhat. I have had trouble running it on windows 2000 and Opensuse so it is best to avoid those two operating systems.
+Places we have hosted node.js are Azure, Heroku, Amazon, Digital Ocean and at home via dnsexit.  The Node application runs well on most operating systems such as windows 7, windows 8, Apple Os X 10 or greater  and Redhat. I have had trouble running it on windows 2000 and Opensuse so it is best to avoid those two operating systems. We are experimenting with hosting on RASPBIAN.
