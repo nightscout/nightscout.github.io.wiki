@@ -5,7 +5,6 @@
 5. Hosting for node.js. I have also hosted at my house with dnsexit. 
    Hosting at home is only for the extreme engineer. 
 6. Hosting for mongodb. I have had good results with Mongolabs.  
-
 7. Internet access for the tablet
 8. A internet browser on any connected device to view the nightscout website.
 9. Basic knowledge on how to compile code and basic node.js knowledge or a friend who can help
