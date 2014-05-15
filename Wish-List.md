@@ -19,4 +19,4 @@ I just decided to host my mongodb and node.js on the raspberry pi to keep electr
 It would be cool to mass produce this setup.  Have a raspberry appliance that you plug into
 you home network and right off the bat it gives you everything you need for nightscout in the 
 cloud run through your own home wifi. You can get a rasberry pi for a one time cost of $35.00.  All
-we need is nightscout/linux bundle image for the raspberry.
+we need is a nightscout/linux bundle image for the raspberry.
