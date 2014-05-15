@@ -10,7 +10,7 @@ You can war drive and  avoid all licensing costs with embedded linux on a raspbe
 You can run android on a rasberry but I am not sure how stable it is. There is 
 an arduino board effort that is pretty far along.
 Bottom line we should aim for one device that is easy to use and inexpensive.  However, I am
-very grateful we have a solution now.  
+very grateful we have a solution now.  -Necroscope
 
 ITEM TWO:
 A nightscout raspberry pi bundle.
@@ -19,4 +19,5 @@ I just decided to host my mongodb and node.js on the raspberry pi to keep electr
 It would be cool to mass produce this setup.  Have a raspberry appliance that you plug into
 you home network and right off the bat it gives you everything you need for nightscout in the 
 cloud run through your own home wifi. You can get a rasberry pi for a one time cost of $35.00.  All
-we need is a nightscout/linux bundle image for the raspberry.
+we need is a nightscout/linux bundle image for the raspberry. Please remember hosting at home is
+only an option for extreme engineers right now.  -Necroscope
