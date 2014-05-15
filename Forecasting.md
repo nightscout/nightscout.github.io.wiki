@@ -11,7 +11,7 @@ The main steps of forecasting are:
 
 4. Implement the method.
 
-5. Evaluate the method (does it hold true? and under what conditions/thresholds), then test it or model it and also calculate maximum likelihood.
+5. Evaluate the method (does it hold true? and under what conditions/thresholds), then test it or model it and also calculate the maximum likelihood.
 
 6. Test the forecasts in the real world and then share the forecasts
 
