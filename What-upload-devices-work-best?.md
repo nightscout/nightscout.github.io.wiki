@@ -15,6 +15,7 @@ If you want to test with other Android devices just make sure they have a mini u
 
 
 What devices have we confirmed NOT to work?
+
 *Sprint Samsung Galaxy S2
 
 
