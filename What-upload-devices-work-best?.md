@@ -12,9 +12,11 @@ You will need an internet connected android device to run the dexcom-uploader so
 
 If you want to test with other Android devices just make sure they have a mini usb port. Please test with other devices. It would be outstanding to see this run on the pebble smart watch or on other Android phones.  While the the Pebble can consume nightscout notifications it can't be used as an uploader yet.
 
+
+
+What devices have we confirmed NOT to work?
+*Sprint Samsung Galaxy S2
+
+
 PS.
 Some Android phones will need to be rooted.
-
-What devices have you confirmed not to work?
-
-*Sprint Samsung Galaxy S2
