@@ -10,4 +10,4 @@ You can war drive and  avoid all licensing costs with embedded linux on a raspbe
 You can run android on a rasberry but I am not sure how stable it is. Node.js runs great
 on the rasberry. Lots of implications here.  There is also an arduino board effort.
 Bottom line we should aim for one device that is easy to use and inexpensive.  However, I am
-very grateful we have a solution now.  -The Necroscope
+very grateful we have a solution now.  
