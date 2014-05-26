@@ -14,8 +14,7 @@ Welcome to the cgm-remote-monitor wiki!
 
 [Article On Forecasting and Extrapolation](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Forecasting)
 
-[How to Set Node To Auto Restart If It Crashes](https://github.com/rnpenguin/cgm-remote-monitor/wiki/RESTART-NODE-AUTOMATICALLY)
-
+[How to Set Node To Auto Restart If It Crashes](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Restart-Node.js-automatically)
 
 
 [Wish List](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Wish-List)
