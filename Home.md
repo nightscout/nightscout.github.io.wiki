@@ -16,6 +16,7 @@ Welcome to the cgm-remote-monitor wiki!
 
 [How to Set Node To Auto Restart If It Crashes](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Restart-Node.js-automatically)
 
+[Error Messages & Solutions](https://github.com/nightscout/nightscout.github.io/wiki/Error-Messages-and-Solutions)
 
 [Wish List](https://github.com/rnpenguin/cgm-remote-monitor/wiki/Wish-List)
 
