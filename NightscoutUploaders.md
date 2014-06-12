@@ -28,7 +28,8 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 ## Tablets
 Tablet | Size | Cost | Comments
 ------ | ---- | ---- | --------
-Visual Land | 7" screen | $79-$99 | Can leave on power cord.
+Visual Land | 7" | $79-$99 | Can leave on power cord.
+Lenovo Mix 2 | 8" - 11" | ? | 
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
