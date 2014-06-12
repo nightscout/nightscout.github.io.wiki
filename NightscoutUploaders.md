@@ -11,3 +11,6 @@ A NightscoutUploader is a device which:
 ## MOTO G
 
 ## Samsung Galaxy S4
+
+## Samsung Galaxy S3
+* Supports USB OTG out of the box. (Tested: Verizon Galaxy S3)
