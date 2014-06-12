@@ -13,7 +13,7 @@ All of these phones are assumed to have USB OTG out of the box, unless otherwise
 
 Phone | Size | Cost | Comments | More
 ----- | ---- | ---- | -------- | ----
-MOTO G | Medium | $100-$200 | Long Battery Life. | [[More info](#moto-g-motorola)]
+MOTO G | Medium | $100-$200 | Long Battery Life. | [[More ↓](#moto-g-motorola)]
 LG G2 | ? | ? | 
 Droid MAXX | Large | ? | Long battery life! * Wireless charging. | [[More info](#droid-maxx-motorola)]
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
