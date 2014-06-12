@@ -1,16 +1,16 @@
 # Information on Carriers
-The Nightscout Uploader app users very little data, it should be need no more than 15mb per month.
+Cost is for individual plans. The Nightscout Uploader app users very little data, it should be need no more than 15mb per month.
 
-Carrier | Cost per mo | Notes
-------- | :---------: | -----
-AT&T | $30 / $15** | $30 smartphone plan, 50mb.
+Carrier | Cost per mo | Data Limit
+------- | :---------: | ----------
+AT&T | $30 / $15** | 50mb
 ConsumerCellular | ? | 
-FreedomPop | Free | 
-RepublicWireless | $25 | 
+FreedomPop | Free | 500mb
+RepublicWireless | $25 | 100mb
 Sprint | ? | 
-Ting | $9 | $9 gets you a 100mb data plan, no voice, no text.
-TMobile | ? | 
-Verizon | $60 / $40* | 
+Ting | $9 | 100mb
+T-Mobile | $50 / $10** | 1gb
+Verizon | $60 / $40* | 2gb
 
-* *Indicates the add a line price.
+* *Add a line price.
 * **Tablet data only.
