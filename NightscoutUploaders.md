@@ -34,7 +34,11 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 
 ## More Device Information
 ### Moto G (Motorola)
+* Can be activated on the Ting network ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/568486926605901/))
 * [Official page](http://www.motorola.com/us/moto-g-pdp-1/Moto-G/moto-g-pdp.html)
+
 ### Droid MAXX (Motorola)
 * [Official page](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
+
+### 
 
