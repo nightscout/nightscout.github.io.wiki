@@ -17,7 +17,7 @@ MOTO G | Medium | $100-$200 | Long Battery Life. * $79-$99 Boost Mobile & activa
 LG G2 | ? | ? | 
 Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
-Droid Mini | Small | Wireless Charging works while uploading CGM data.
+Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
 Xperia Ray | Small | $250 | 
 Galaxy S4 | Large | ? | 
 Galaxy S3 | Large | ? | 
