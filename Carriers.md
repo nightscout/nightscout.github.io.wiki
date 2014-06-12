@@ -3,12 +3,12 @@ The Nightscout Uploader app users very little data, it should be need no more th
 
 ## US Carriers
 
-Carrier | Cost per mo | Data Limit
-------- | :---------: | ----------
+Carrier | Cost per mo | Data Limit | More
+------- | :---------: | ---------- | :----:
 AT&T | $45 / $15* | 300mb / 250mb
 ConsumerCellular | $5 | 100mb
-FreedomPop | Free | 500mb
-RepublicWireless | $25 | 100mb
+FreedomPop | Free | 500mb | [details](#freedompop)
+RepublicWireless | $25 | 100mb 
 Sprint | $70 / $10* | 1gb / 500mb
 Ting | $9 | 100mb
 T-Mobile | $50 / $10* | 1gb
@@ -23,3 +23,8 @@ Costs are for individual plans, except for add a line pricing as indicated with 
 Region | Carrier  | Cost per mo | Data Limit
 ------ | -------- | :---------: | ----------
 ? | ? | ? | ?
+
+## Carrier Specific Tips & Tricks
+### [FreedomPop](http://www.freedompop.com)
+* Free service includes 200 minutes of talk, 500 texts, and 500mb of data.
+* [Official BYOD (Bring Your Own Device) list](https://forums.freedompop.com/discussion/145/update-special-offer-supported-phones-what-phones-can-i-activate-with-freedompop-on-byod)
