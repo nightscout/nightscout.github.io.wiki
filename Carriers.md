@@ -6,7 +6,7 @@ Carrier | Cost per mo | Notes
 AT&T | $30 / $15** | $30 smartphone plan, 50mb.
 ConsumerCellular | ? | 
 FreedomPop | Free | 
-RepublicWireless | ? | 
+RepublicWireless | $25 | 
 Sprint | ? | 
 Ting | $9 | $9 gets you a 100mb data plan, no voice, no text.
 TMobile | ? | 
