@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[What upload devices work best?]] ▸ [[NightscoutUploaders]]
+
 # Nightscout Uploader
 
 A NightscoutUploader is a device which:
