@@ -13,7 +13,7 @@ All of these phones are assumed to have USB OTG out of the box, unless otherwise
 
 Phone | Size | Cost | Comments
 ----- | ---- | ---- | --------
-MOTO G | Medium | $100-$200 | Long Battery Life. * $79-$99 Boost Mobile & activate on [Ting](https://github.com/nightscout/nightscout.github.io/wiki/Carriers).
+MOTO G | Medium | $100-$200 | Long Battery Life. [[More info](#moto-g)]
 LG G2 | ? | ? | 
 Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
