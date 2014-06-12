@@ -32,7 +32,7 @@ Visual Land | 7" screen | $79-$99 | Can leave on power cord.
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
-## Device Tips & Tricks
+## Device Specific Tips & Tricks
 Here are some device specific tips and tricks members of the [CGM in the Cloud](https://www.facebook.com/groups/cgminthecloud/?fref=nf) Facebook Group has shared!
 ### Moto G (Motorola)
 * The Boost Mobile Moto G, can be activated on the Ting network ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/568486926605901/)), but not FreedomPop ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/572697519518175/)). Buy it at Walmart and tell them you do not want to activate it in the store. **Do not open the box** just in case the activation does not work, so you can take it back to Walmart. The number you need for activation is on the outside of the box! :)
