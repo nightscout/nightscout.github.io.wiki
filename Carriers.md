@@ -3,7 +3,7 @@ The Nightscout Uploader app users very little data, it should be need no more th
 
 Carrier | Cost per mo | Notes
 ------- | :---------: | -----
-AT&T | ? | 
+AT&T | $30 / $15** | $30 smartphone plan, 50mb.
 ConsumerCellular | ? | 
 FreedomPop | Free | 
 RepublicWireless | ? | 
@@ -13,3 +13,4 @@ TMobile | ? |
 Verizon | $60 / $40* | 
 
 * Indicates the add a line price.
+** Tablet data only.
