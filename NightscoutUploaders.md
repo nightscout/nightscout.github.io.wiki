@@ -15,7 +15,7 @@ Phone | Size | Cost | Comments
 ----- | ---- | ---- | --------
 MOTO G | Medium | $100-$200 | Long Battery Life. * $79-$99 Boost Mobile & activate on [Ting](https://github.com/nightscout/nightscout.github.io/wiki/Carriers).
 LG G2 | ? | ? | 
-Droid MAXX | Large | ? | Long battery life! * Wireless charging. * [info](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
+Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
 Droid Mini | Small | Wireless Charging works while uploading CGM data.
 Xperia Ray | Small | $250 | 
@@ -31,4 +31,8 @@ Tablet | Size | Cost | Comments
 Visual Land | 7" screen | $79-$99 | Can leave on power cord.
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
+
+## More Device Information
+### Droid MAXX
+ * [Official page](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
 
