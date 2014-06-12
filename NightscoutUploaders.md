@@ -11,11 +11,11 @@ A NightscoutUploader is a device which:
 ## Phones
 All of these phones are assumed to have USB OTG out of the box, unless otherwise noted in the comments.
 
-Phone | Size | Cost | Comments
------ | ---- | ---- | --------
-MOTO G | Medium | $100-$200 | Long Battery Life. [[More info](#moto-g)]
+Phone | Size | Cost | Comments | More
+----- | ---- | ---- | -------- | ----
+MOTO G | Medium | $100-$200 | Long Battery Life. | [[More info](#moto-g-motorola)]
 LG G2 | ? | ? | 
-Droid MAXX | Large | ? | Long battery life! * Wireless charging.
+Droid MAXX | Large | ? | Long battery life! * Wireless charging. | [[More info](#droid-maxx-motorola)]
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
 Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
 Xperia Ray | Small | $250 | 
