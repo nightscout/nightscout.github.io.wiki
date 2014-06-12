@@ -6,11 +6,14 @@ A NightscoutUploader is a device which:
 * internet connectivity - type does not matter, can be through data plan or wifi
 * runs Android app
 
-## LG G2
+## Phones
+### LG G2
 
-## MOTO G
+### MOTO G
 
-## Samsung Galaxy S4
+### Samsung Galaxy S4
 
-## Samsung Galaxy S3
+### Samsung Galaxy S3
 * Supports USB OTG out of the box. (Tested: Verizon Galaxy S3)
+
+## Tablets
