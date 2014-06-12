@@ -9,7 +9,7 @@ AT&T | $45 / $15* | 300mb / 250mb
 ConsumerCellular | $5 | 100mb
 FreedomPop | Free | 500mb
 RepublicWireless | $25 | 100mb
-Sprint | $70 / $10** | 1gb / 500mb
+Sprint | $70 / $10* | 1gb / 500mb
 Ting | $9 | 100mb
 T-Mobile | $50 / $10* | 1gb
 Verizon | $60 / $25* / $40** | 2gb / 250mb / shared
