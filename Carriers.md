@@ -4,7 +4,7 @@ Cost is for individual plans. The Nightscout Uploader app users very little data
 Carrier | Cost per mo | Data Limit
 ------- | :---------: | ----------
 AT&T | $45 / $15* | 300mb / 250mb
-ConsumerCellular | ? | 
+ConsumerCellular | $5 | 100mb
 FreedomPop | Free | 500mb
 RepublicWireless | $25 | 100mb
 Sprint | $70 / $10** | 1gb / 500mb
