@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[NightscoutUploaders]] ▸ [[What upload devices work best?]]
+
 You will need an internet connected android device to run the dexcom-uploader software on.  This device will connect to your dexcom receiver via a usb cable. The android device will upload your data to your mongodb database.  Your mongodb database must be internet connected and the same with your android device.  The below is a list of devices we have run the dexcom-uploader software on.  It should run on the majority of android devices but we have tested it on the below devices.
 
 * Visual Land Android Tablet
