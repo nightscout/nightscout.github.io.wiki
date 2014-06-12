@@ -9,21 +9,12 @@ A NightscoutUploader is a device which:
 ## Phones
 Phone | Size | Cost | Comments
 ----- | ---- | ---- | --------
-MOTO G | Medium | $100-$200 | * Long Battery Life. * $79-$99 Boost Mobile & activate on [Ting](https://github.com/nightscout/nightscout.github.io/wiki/Carriers#ting).
+MOTO G | Medium | $100-$200 | Long Battery Life. * $79-$99 Boost Mobile & activate on [Ting](https://github.com/nightscout/nightscout.github.io/wiki/Carriers#ting).
 LG G2 | ? | ? | 
-### LG G2
+Droid MAXX | Large | ? | Long battery life! * Wireless charging. * [info](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
+Galaxy S4 | Large | ? | 
+Galaxy S3 | ? | ? |
 
-### MOTO G
-
-### Motorola Droid MAXX ([info](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html))
-* Supports USB OTG out of the box.
-* Long battery life!
-* Wireless charging.
-
-### Samsung Galaxy S4
-
-### Samsung Galaxy S3
-* Supports USB OTG out of the box. (Tested: Verizon Galaxy S3)
-
+This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 ## Tablets
  
