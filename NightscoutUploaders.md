@@ -33,6 +33,8 @@ Visual Land | 7" screen | $79-$99 | Can leave on power cord.
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
 ## More Device Information
-### Droid MAXX
- * [Official page](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
+### Moto G (Motorola)
+* [Official page](http://www.motorola.com/us/moto-g-pdp-1/Moto-G/moto-g-pdp.html)
+### Droid MAXX (Motorola)
+* [Official page](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
 
