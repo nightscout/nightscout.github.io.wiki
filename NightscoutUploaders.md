@@ -7,6 +7,8 @@ A NightscoutUploader is a device which:
 * runs Android app
 
 ## Phones
+All phones listed below are assumed to have USB OTG out of the box, unless otherwise noted in the comments.
+
 Phone | Size | Cost | Comments
 ----- | ---- | ---- | --------
 MOTO G | Medium | $100-$200 | Long Battery Life. * $79-$99 Boost Mobile & activate on [Ting](https://github.com/nightscout/nightscout.github.io/wiki/Carriers#ting).
