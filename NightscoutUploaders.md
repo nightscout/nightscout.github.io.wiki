@@ -10,6 +10,13 @@ A NightscoutUploader is a device which:
 ### LG G2
 
 ### MOTO G
+* Supports USB OTG out of the box.
+* Long battery life!
+
+### Motorola Droid MAXX ([info](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html))
+* Supports USB OTG out of the box.
+* Long battery life!
+* Wireless charging.
 
 ### Samsung Galaxy S4
 
