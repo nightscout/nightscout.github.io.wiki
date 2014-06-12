@@ -9,7 +9,7 @@ A NightscoutUploader is a device which:
 * runs Android app
 
 ## Phones
-All phones listed below are assumed to have USB OTG out of the box, unless otherwise noted in the comments.
+All of these phones are assumed to have USB OTG out of the box, unless otherwise noted in the comments.
 
 Phone | Size | Cost | Comments
 ----- | ---- | ---- | --------
@@ -29,3 +29,6 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 Tablet | Size | Cost | Comments
 ------ | ---- | ---- | --------
 Visual Land | 7" screen | $79-$99 | Can leave on power cord.
+
+This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
+
