@@ -25,6 +25,7 @@ Region | Carrier  | Cost per mo | Data Limit
 ? | ? | ? | ?
 
 ## Carrier Specific Tips & Tricks
-### [FreedomPop](http://www.freedompop.com)
+### FreedomPop
 * Free service includes 200 minutes of talk, 500 texts, and 500mb of data.
 * [Official BYOD (Bring Your Own Device) list](https://forums.freedompop.com/discussion/145/update-special-offer-supported-phones-what-phones-can-i-activate-with-freedompop-on-byod)
+* [www.freedompop.com](http://www.freedompop.com)
