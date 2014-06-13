@@ -27,7 +27,7 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 
 ## Tablets
 Tablet | Size | Cost | Comments
------- | ---- | ---- | --------
+------ | ---- | :----: | --------
 Visual Land | 7" | $79-$99 | Can leave on power cord.
 Lenovo Mix 2 | 8" - 11" | ? | 
 
@@ -35,7 +35,7 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 
 ## TV Set Top Boxes
 Device | Cost | Comments
------- | ---- | --------
+------ | :----: | --------
 G-Box Midnight MX2 | $80-$120 | 
 MK808B Android Stick | $40 | 
 
