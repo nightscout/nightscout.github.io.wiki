@@ -15,7 +15,7 @@ Phone | Size | Cost | Comments | More
 ----- | ---- | :----: | -------- | :----:
 MOTO G | Medium | $100-$200 |  Not rooted, ~12 hours on full charge | [details](#moto-g-motorola)
 LG G2 | Large | ? | Not rooted, ~13 hours on full charge
-Droid MAXX | Large | ? | Long battery life! * Wireless charging. | [details](#droid-maxx-motorola)
+Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
 Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
 Xperia Ray | Small | $250 | 
@@ -45,8 +45,5 @@ Here are some device specific tips and tricks members of the [CGM in the Cloud](
 * The Boost Mobile Moto G, can be activated on the Ting network ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/568486926605901/)), but not FreedomPop ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/572697519518175/)). Buy it at Walmart and tell them you do not want to activate it in the store. **Do not open the box** just in case the activation does not work, so you can take it back to Walmart. The number you need for activation is on the outside of the box! :)
 * [Official page](http://www.motorola.com/us/moto-g-pdp-1/Moto-G/moto-g-pdp.html)
 
-### Droid MAXX (Motorola)
-* [Official page](http://www.motorola.com/us/consumers/shop-all-mobile-phones/Droid-Maxx/m-droid-maxx.html)
 
-### 
 
