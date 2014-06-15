@@ -22,7 +22,7 @@ Xperia Ray | Small | $250 |
 Galaxy S4 | Large | ? | Not rooted, ~13 hours on full charge
 Galaxy S3 | Large | ? | 
 Nexus 5 | Large | ? | Cannot upload and wireless charge simultaneously.
-Xperia U ST25 | $120-$150 | ? | [details](#sony-xperia-u-st25)
+Xperia U ST25 | Small | $120-$150 | ? | [details](#sony-xperia-u-st25)
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
