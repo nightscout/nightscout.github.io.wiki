@@ -22,6 +22,7 @@ Xperia Ray | Small | $250 |
 Galaxy S4 | Large | ? | Not rooted, ~13 hours on full charge
 Galaxy S3 | Large | ? | 
 Nexus 5 | Large | ? | Cannot upload and wireless charge simultaneously.
+Xperia U ST25 | $120-$150 | ? | [details](#sony-xperia-u-st25)
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
@@ -54,3 +55,13 @@ Here are some device specific tips and tricks members of the [CGM in the Cloud](
 >Lorenzo Gonzalez 
 >CEO / Software Architect 
 >www.valarm.net
+
+### Sony Xperia U ST25
+> I was reading the Nightscout "Quick-Start" guide and the recommended devices and noticed that a "dedicated" Android device is recommended. For this purpose (and especially where WiFi is not a great or reliable option) we can highly recommend the Sony Xperia 'U' ST25a (ST25i is the international version). These small Android phones typically ship with Android 2.2, but are easily upgraded to 4.0.4 with an official, Sony-published update. Once upgraded to 4.0.4, they are OTG-capable, work well with our OTG+Charging Y-cable, and perhaps best of all, are readily available for $120 or less (the last one we bought was only $99, brand new).
+>
+> Here's our writeup on this phone, our favorite device for remote/mobile monitoring (links for official update are near the bottom):
+http://www.valarm.net/blog/sony-xperia-u-st25i/
+> 
+>Best regards,
+>Lorenzo Gonzalez
+>CEO / Software Architect
