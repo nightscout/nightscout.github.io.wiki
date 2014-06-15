@@ -22,7 +22,7 @@ Xperia Ray | Small | $250 |
 Galaxy S4 | Large | ? | Not rooted, ~13 hours on full charge
 Galaxy S3 | Large | ? | 
 Nexus 5 | Large | ? | Cannot upload and wireless charge simultaneously.
-Xperia U ST25 | Small | $120-$150 | ? | [details](#sony-xperia-u-st25)
+Xperia U ST25 | Small | $120-$150 | GSM phone recommended by Valarm CEO. | [details](#sony-xperia-u-st25)
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
@@ -39,7 +39,7 @@ Device | Cost | Comments | More
 ------ | :---: | ------- | ----
 G-Box Midnight MX2 | $80-$120 | 
 Tronsmart MK808B | $40 | 
-Tronsmart Mk908II | $70 | | [Details](#mk908ii)
+Tronsmart Mk908II | $70 | Recommended by Valarm CEO. | [Details](#mk908ii)
 
 ## Device Specific Tips & Tricks
 Here are some device specific tips and tricks members of the [CGM in the Cloud](https://www.facebook.com/groups/cgminthecloud/) Facebook Group has shared!
