@@ -34,10 +34,11 @@ Lenovo Mix 2 | 8" - 11" | ? |
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
 ## TV Set Top Boxes
-Device | Cost | Comments
------- | :----: | --------
+Device | Cost | Comments | More
+------ | :---: | ------- | ----
 G-Box Midnight MX2 | $80-$120 | 
-MK808B Android Stick | $40 | 
+Tronsmart MK808B | $40 | 
+Tronsmart Mk908II | $70 | | [Details](#mk908ii)
 
 ## Device Specific Tips & Tricks
 Here are some device specific tips and tricks members of the [CGM in the Cloud](https://www.facebook.com/groups/cgminthecloud/) Facebook Group has shared!
@@ -46,4 +47,10 @@ Here are some device specific tips and tricks members of the [CGM in the Cloud](
 * [Official page](http://www.motorola.com/us/moto-g-pdp-1/Moto-G/moto-g-pdp.html)
 
 
-
+### Mk908II
+> I ... recommend that you and the very cool Nightscout CGM project (my XXX and XXXXXX both have diabetes) have a look at the Android TV stick devices, like the MK908II (that's really the best one we've found) - this thing is $69 and is basically a 'headless' Android tablet. Just plug it into any computer monitor or TV with HDMI, add a mouse via USB or bluetooth, and blam, you have a fully functional Android device with built-in WiFi and a dedicated, full-size USB port, PLUS a second OTG-USB port, AND a dedicated power plug. And it keeps working if you unplug the TV. We and some of our customers use these things for simple/unattended monitoring (of water wells, vineyards, incubators, etc) and they work fine, as long as you don't try to attach a USB hub and a bunch of sensors, then they get wonky.
+>
+>Best regards, 
+>Lorenzo Gonzalez 
+>CEO / Software Architect 
+>www.valarm.net
