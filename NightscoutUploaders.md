@@ -8,7 +8,7 @@ A NightscoutUploader is a device which:
 * internet connectivity - type does not matter, can be through data plan or wifi
 * runs Android app
 
-If your device is not listed, do a Google search "<device name> USB OTG" to research if it works. Some devices will require the device to be rooted and a new "kernel" to be installed. But most phones do not support USB OTG.
+If your device is not listed, do a Google search "<device name> USB OTG" to research if it works. Most phones do not support USB OTG. Read the discussions carefully as some devices will require the device to be rooted and a new "kernel" to be installed.
 
 Search example: [moto g usb otg](https://www.google.com/search?q=moto+g+usb+otg)
 
