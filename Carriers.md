@@ -9,7 +9,7 @@ AT&T | $45 / $15* | 300mb / 250mb
 ConsumerCellular | $5 | 100mb
 Cricket | $35 | 500mb 
 FreedomPop | Free | 500mb | [details](#freedompop)
-RepublicWireless | $25 | 100mb
+RepublicWireless | $25 | Unlimited
 Sprint | $70 / $10* | 1gb / 500mb
 Ting | $9 | 100mb | [details](#ting)
 T-Mobile | $50 / $10* | 1gb
