@@ -1,5 +1,5 @@
 # Information on Carriers
-The Nightscout Uploader app users very little data, it should be need no more than 15mb per month.
+The Nightscout Uploader app uses approximately 60mb per month. ([source](https://www.facebook.com/groups/cgminthecloud/permalink/582432831877977/))
 
 ## US Carriers
 
