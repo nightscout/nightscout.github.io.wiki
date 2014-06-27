@@ -23,7 +23,9 @@ Costs are for individual plans, except for add a line pricing as indicated with 
 ## International Carriers
 Region | Carrier  | Cost per mo | Data Limit
 ------ | -------- | :---------: | ----------
+Canada | Rogers | $10* | 100mb
 ? | ? | ? | ?
+* *Tablet data only.
 
 ## Carrier Specific Tips & Tricks
 ### FreedomPop
