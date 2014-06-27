@@ -40,6 +40,8 @@ Lenovo Mix 2 | 8" - 11" | ? |
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
 ## TV Set Top Boxes
+These are fairly small devices which need to be hooked up to a TV while you set it up the first time. Afterwards they are compact devices without screens that just need power to run.
+
 Device | Cost | Comments | More
 ------ | :---: | ------- | ----
 G-Box Midnight MX2 | $80-$120 | 
