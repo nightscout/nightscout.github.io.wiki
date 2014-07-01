@@ -18,7 +18,7 @@ All of these phones are assumed to have USB OTG out of the box, unless otherwise
 Phone | Size | Cost | Comments | More
 ----- | ---- | :----: | -------- | :----:
 MOTO G | Medium | $100-$200 |  Not rooted, ~12 hours on full charge | [details](#moto-g-motorola)
-LG G2 | Large | ? | Not rooted, ~13 hours on full charge
+LG G2 | Large | $400 | Not rooted, ~13 hours on full charge
 Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
 Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
