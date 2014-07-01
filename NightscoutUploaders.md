@@ -24,7 +24,7 @@ Droid Razr M | Large | $150 | Original Android code was developed for this devic
 Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
 Xperia Ray | Small | $250 | 
 Galaxy S4 | Large | ? | Not rooted, ~13 hours on full charge
-Galaxy S3 | Large | ? | 
+Galaxy S3 | Large | ? | Can charge it overnight while it still uploads with a Y cord.[via](https://www.facebook.com/groups/cgminthecloud/permalink/584158135038780/?comment_id=584161115038482&offset=0&total_comments=3)
 Nexus 5 | Large | ? | Cannot upload and wireless charge simultaneously.
 Xperia U ST25 | Small | $120-$150 | GSM phone recommended by Valarm CEO. | [details](#sony-xperia-u-st25)
 
