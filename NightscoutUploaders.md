@@ -22,7 +22,7 @@ LG G2 | Large | $400 | Not rooted, ~13 hours on full charge
 Droid MAXX | Large | ? | Long battery life! * Wireless charging.
 Droid Razr M | Large | $150 | Original Android code was developed for this device.
 Droid Mini | Small | ? | Wireless Charging works while uploading CGM data.
-Xperia Ray | Small | $250 | 
+*Xperia Ray* | *Small* | *$250* | **Two users are having [problems](http://nightscout.info/forum/discussion/85/xperia-ray).**
 Galaxy S4 | Large | ? | Not rooted, ~13 hours on full charge
 Galaxy S3 | Large | ? | Can charge it overnight while it still uploads with a Y cord. [Source](https://www.facebook.com/groups/cgminthecloud/permalink/584158135038780/?comment_id=584161115038482&offset=0&total_comments=3)
 Nexus 5 | Large | ? | Cannot upload and wireless charge simultaneously.
