@@ -22,4 +22,4 @@ Welcome to the cgm-remote-monitor wiki!
 
 [Wish List](Wish-List)
 
-We are working hard to make Nightscout easier to use!  
+Nightscout is getting easier to use keep up the great work!  
