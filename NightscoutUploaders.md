@@ -35,7 +35,7 @@ This is a summary of the details found [in this spreadsheet](https://docs.google
 ## Tablets
 Tablet | Size | Cost | Comments
 ------ | ---- | :----: | --------
-RCA | 7" | $69 | Both power is supplied by separate port. Available at [Walmart](http://www.walmart.com/ip/RCA-7-Tablet-4GB-Memory/28458515).
+RCA | 7" | $69 | Power is supplied by separate port, both power and the Dexcom can be connected at the same time! Available at [Walmart](http://www.walmart.com/ip/RCA-7-Tablet-4GB-Memory/28458515).
 Visual Land | 7" | $79-$99 | Can leave on power cord.
 Lenovo Mix 2 | 8" - 11" | ? | 
 
