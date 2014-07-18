@@ -38,6 +38,8 @@ Tablet | Size | Cost | Comments
 RCA | 7" | $69 | Power is supplied by separate port, both power and the Dexcom can be connected at the same time! Available at [Walmart](http://www.walmart.com/ip/RCA-7-Tablet-4GB-Memory/28458515).
 Visual Land | 7" | $79-$99 | Can leave on power cord.
 Lenovo Mix 2 | 8" - 11" | ? | 
+Nexus 7 | 7" | $229-$349 | Cannot upload and wireless charge simultaneously.
+Nexus 10 | 10" | $399-$499 | Charging and OTG ports are separate, both can be used simultaneously
 
 This is a summary of the details found [in this spreadsheet](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit#gid=0).
 
