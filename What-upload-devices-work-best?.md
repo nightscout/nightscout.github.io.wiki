@@ -12,8 +12,8 @@ You will need an internet connected android device to run the dexcom-uploader so
 * MK808B Android Stick
 * Samsung Galaxy s3 smart phone
 
-See the Master list here for the most recent information
-[uploader list](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit?pli=1#gid=0)
+See the Master for the most recent information
+[Master uploader list](https://docs.google.com/a/hanifin.net/spreadsheets/d/1q6-MszAhMI_6vNPKZSOAFyDAIRHMIgGbQQMwJHrZ1TI/edit?pli=1#gid=0)
 
 If you want to test with other Android devices just make sure they have a mini usb port. Please test with other android devices. It would be outstanding to see the above list expanded.  While the the Pebble can consume nightscout notifications it can't be used as an uploader yet.
 
