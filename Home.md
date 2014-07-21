@@ -1,4 +1,4 @@
-Welcome to the cgm-remote-monitor wiki!
+Welcome to the cgm-remote-monitor wiki!  You found the right place to get started!
 
 [[Requirements]]
 
