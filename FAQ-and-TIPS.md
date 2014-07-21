@@ -24,7 +24,7 @@ Check out this link https://github.com/jasoncalabrese/cgm-pebble
 `## 6. How can I see and change my data in mongodb, I would like to add finger sticks:`
 The Necroscope loves robomongo http://robomongo.org/
 
-`## 7. Nightscout seems to be working but no data is showing the charts:`
+`## 7. Nightscout seems to be working but no data is showing in the charts:`
 Is the date on your dexcom receiver set correctly? It might not be.
 
 
