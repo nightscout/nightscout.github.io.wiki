@@ -1,5 +1,5 @@
-``## 0. Where is the quickstart guide:``
-[Right here >>The Quick Start Guide (Draft Version)](https://docs.google.com/document/d/1RP-0KAX0Z46iGmShBdygY7_vQN1d-xEgtK_dSsjCA20/edit?pli=1)
+``## 0. Where is the old quickstart guide it had handy comments:``
+[Right here >>The Quick Start Guide (Old Version)](https://docs.google.com/document/d/1RP-0KAX0Z46iGmShBdygY7_vQN1d-xEgtK_dSsjCA20/edit?pli=1)
 
 ``## 1. Authentication:``
 If your mongodb instance requires a user name and password edit the database_configuration.json
