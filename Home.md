@@ -2,7 +2,7 @@ Welcome to the cgm-remote-monitor wiki!  You found the right place to get starte
 
 [[Requirements]]
 
-[The Quick Start Guide (Draft Version)](http://nightscout.github.io/)
+[The Quick Start Guide (Best Version)](http://nightscout.github.io/posts/01-quickstart/)
 
 [[FAQ-and-TIPS]]
 
