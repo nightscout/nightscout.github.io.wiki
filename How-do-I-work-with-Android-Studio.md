@@ -9,6 +9,6 @@ I test the phones by plugging it in and seeing if I can pull up some spy photogr
 
 [Android Studio Uploader Compilation Guide Link Click Here](http://secureserver.brokersocial.com:443/cgm_uploader.pdf)
 
-Also on your Android device turn on developer options (under settings>>about>>try clicking the build number 5 times) then in Android studio edit the configuration. Run>>edit configuration>>general>>check the USB device option. On the Android under developer options enable usb debugging. Plug your android device in your computer usb port and then run the android studo project, then it will build and deploy.  If you have problems you can use the emulator instead it will still create the .apk file. Just search your disk for it.
+Also on your Android device turn on developer options (under settings>>about>>try clicking the build number 5 times) then in Android studio edit the configuration. Run>>edit configuration>>general>>check the USB device option. On the Android under developer options enable usb debugging. Plug your android device in your computer usb port and then run the android studio project, then it will build and deploy.  If you have problems you can use the emulator instead it will still create the .apk file. Just search your disk for it.
 
 It would be high risk to us if we compiled it for you. Plus we want you to make improvements! 
