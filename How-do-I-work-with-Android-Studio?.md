@@ -7,4 +7,4 @@ movie.  By the way "on the go micro usb flash card" is great way to see if Andro
 devices support OTG.  I always bring it to the phone store and pretend I am a spy when
 I test the phones by plugging it in and seeing if I can pull up some photographs.
 
-[Android Studio Uploader Compilation Guide](http://secureserver.brokersocial.com:443/cgm_uploader.pdf)
+[Android Studio Uploader Compilation Guide Link](http://secureserver.brokersocial.com:443/cgm_uploader.pdf)
