@@ -10,6 +10,8 @@ Welcome to the cgm-remote-monitor wiki!  You found the right place to get starte
 
 [[What upload devices work best?]]
 
+[[How-do-I-work-with-Android-Studio]]
+
 [[Wearables]]
 
 [What Do The Blue Dots Mean?](Blue-Dots)
