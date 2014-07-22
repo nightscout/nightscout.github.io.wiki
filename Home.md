@@ -25,4 +25,4 @@ Welcome to the cgm-remote-monitor wiki!  You found the right place to get starte
 [Wish List](Wish-List)
 
 Nightscout is getting easier to use keep up the great work!  If you are having trouble with 
-one of the technologies we use remember besides the wiki google search is also your friend.
+one of the technologies we use remember besides the wiki, google search is also your friend.
