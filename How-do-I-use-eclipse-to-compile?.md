@@ -1,6 +1,5 @@
 
-
-First install Oracle’s (formerly Sun’s) Java JDK and the Java Runtime Environment, then install Eclipse. Then make sure the Android SDK is updated. 
+First install Oracle’s (formerly Sun’s) Java JDK and the Java Runtime Environment, then install Eclipse. Then make sure the Android SDK is installed and updated. 
 
 Google provides their SDK and the Eclipse IDE in a single preconfigured download. At the time of writing this it can be found at http://developer.android.com/sdk/index.html
 
