@@ -24,6 +24,8 @@ Welcome to the cgm-remote-monitor wiki!  You found the right place to get starte
 
 [Error Messages & Solutions](Error-Messages-and-Solutions)
 
+Want to be a nightscout developer (So-you-want-to-help-code)
+
 [Wish List](Wish-List)
 
 Nightscout is getting easier to use keep up the great work!  If you are having trouble with 
