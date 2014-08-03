@@ -8,6 +8,8 @@ Welcome to the Nightscout wiki!  You found the right place to get started!
 
 [The Main Hub For Everything Nightscout] (http://nightscout.github.io/)
 
+[Outstanding User Discussion Forums] (http://www.nightscout.info/forum/)
+
 [[FAQ-and-TIPS]]
 
 [[What Browsers Work Best?]]
