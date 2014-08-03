@@ -1,8 +1,10 @@
-Welcome to the cgm-remote-monitor wiki!  You found the right place to get started!
+Welcome to the Nightscout wiki!  You found the right place to get started!
 
 [[Requirements]]
 
-[The Quick Start Guide (Best Version)](http://nightscout.github.io/posts/01-quickstart/)
+[The Quick Start Install Guide (Facebook Community Version)(http://www.nightscout.info/)
+
+[The Quick Start Guide (Developer Version)](http://nightscout.github.io/posts/01-quickstart/)
 
 [[FAQ-and-TIPS]]
 
