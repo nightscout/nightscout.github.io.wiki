@@ -10,6 +10,8 @@ Welcome to the Nightscout wiki!  You found the right place to get started!
 
 [Outstanding User Discussion Forums] (http://www.nightscout.info/forum/)
 
+[Can I sell Nightscout?] (https://github.com/nightscout/nightscout.github.io/wiki/Can-I-sell-Nightscout%3F)
+
 [[FAQ-and-TIPS]]
 
 [[What Browsers Work Best?]]
