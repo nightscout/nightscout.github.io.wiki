@@ -16,7 +16,7 @@ Welcome to the Nightscout wiki!  You found the right place to get started!
 
 [How Do I Use Eclipse To Create The APK](https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-use-eclipse-to-compile%3F)
 
-[CRM Remote Monitor Release Notes](https://github.com/nightscout/cgm-remote-monitor/wiki)
+[CGM Remote Monitor Release Notes](https://github.com/nightscout/cgm-remote-monitor/wiki)
 
 [[Wearables]]
 
