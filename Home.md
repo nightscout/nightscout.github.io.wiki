@@ -6,6 +6,8 @@ Welcome to the Nightscout wiki!  You found the right place to get started!
 
 [The Quick Start Guide (Developer Version)](http://nightscout.github.io/posts/01-quickstart/)
 
+[The Main Hub For Everything Nightscout] (http://nightscout.github.io/)
+
 [[FAQ-and-TIPS]]
 
 [[What Browsers Work Best?]]
