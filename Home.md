@@ -1,12 +1,13 @@
 Welcome to the Nightscout wiki!  You found the right place to get started!
 
+[The Main Hub For Everything Nightscout] (http://nightscout.github.io/)
+
 [[Requirements]]
 
 [The Quick Start Install Guide (Facebook Community Version)](http://www.nightscout.info/wiki/welcome)
 
 [The Quick Start Guide (Technical Version)](http://nightscout.github.io/posts/01-quickstart/)
 
-[The Main Hub For Everything Nightscout] (http://nightscout.github.io/)
 
 [Outstanding User Discussion Forums] (http://www.nightscout.info/forum/)
 
