@@ -28,8 +28,19 @@ The Necroscope loves robomongo http://robomongo.org/
 Is the date on your dexcom receiver set correctly? It might not be.
 
 
-Other notes: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install".  Bower install requires GIT to be in your path.
+BOWER NOTES: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install".  Bower install requires GIT to be in your path.
 Install git if you don't have it and follow this guide. http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
+
+If you still get command not found on windows try this:
+to add npm's binary folder to the path:
+Find the location of your npm global binaries: npm config get prefix. This path may look something like C:\Users\username\AppData\Roaming\npm.
+Add the path from step 1 to your Path.
+Open the Windows Control Panel, search for environment, then click on either edit environment variables for your account, or Edit the system environment variables`.
+Find the variable named Path or PATH, or create one if it doesn't exist.
+Paste the path from step 1 here (; delimited).
+You need to restart your command prompt window.
+
+You should now be able to enter bower commands.
 
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////
