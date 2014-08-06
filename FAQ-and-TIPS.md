@@ -32,8 +32,8 @@ BOWER NOTES: If you don't get a bower directory under node_modules: Bower may no
 Install git if you don't have it and follow this guide. http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
 
 If you still get command not found on windows try this:
-Add the npm's binary folder to the path:
-Find the location of your npm global binaries: npm config get prefix. This path may look something like C:\Users\username\AppData\Roaming\npm.
+Add the npm's binary folder to the path.
+Find the location of your npm global binaries: type 'npm config get prefix' This path may look something like C:\Users\username\AppData\Roaming\npm.
 Add the path above to your system Path.
 Open the Windows Control Panel, search for environment, then click on either edit environment variables for your account, or Edit the system environment variables`.
 Find the variable named Path or PATH, or create one if it doesn't exist.
