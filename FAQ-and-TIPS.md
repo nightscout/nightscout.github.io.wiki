@@ -34,7 +34,7 @@ Install git if you don't have it and follow this guide. http://blog.countableset
 If you still get command not found on windows try this:
 Add the npm's binary folder to the path:
 Find the location of your npm global binaries: npm config get prefix. This path may look something like C:\Users\username\AppData\Roaming\npm.
-Add the path from step 1 to your Path.
+Add the path above to your system Path.
 Open the Windows Control Panel, search for environment, then click on either edit environment variables for your account, or Edit the system environment variables`.
 Find the variable named Path or PATH, or create one if it doesn't exist.
 Paste the path from step 1 here (; delimited).
