@@ -1,4 +1,4 @@
-Welcome to the Nightscout Technical Wiki!
+Welcome to the Nightscout Developer Wiki!
 
 [Resource For Users to Get Started with NightScout] (http://go.nightscout.info/)
 
