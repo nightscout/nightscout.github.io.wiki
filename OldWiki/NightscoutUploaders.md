@@ -55,7 +55,7 @@ Tronsmart Mk908II | $70 | Recommended by Valarm CEO. | [Details](#mk908ii)
 ## Device Specific Tips & Tricks
 Here are some device specific tips and tricks members of the [CGM in the Cloud](https://www.facebook.com/groups/cgminthecloud/) Facebook Group has shared!
 ### Moto G (Motorola)
-* The Boost Mobile Moto G, can be activated on the Ting network ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/568486926605901/)), but not FreedomPop ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/572697519518175/)). Buy it at Walmart, Target, Best Buy etc,  and tell them you do not want to activate it in the store. **Do not open the box** just in case the activation does not work, so you can take it back to Walmart. The number you need for activation is on the outside of the box! Or, just go to [Ting.com](http://ting.com) and select the BYOD (Bring Your Own Device) link and you will enter the ESN/MEID number.  
+* The Boost Mobile Moto G, can be activated on the Ting network ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/568486926605901/)), but not FreedomPop ([reference](https://www.facebook.com/groups/cgminthecloud/permalink/572697519518175/)). Buy it at Walmart, Target, Best Buy etc,  and tell them you do not want to activate it in the store. **Do not open the box** just in case the activation does not work, so you can take it back to Walmart. The number you need for activation is on the outside of the box! Or, just go to [Ting.com](http://ting.com) and select the BYOD (Bring Your Own Device) link and you will enter the ESN/MEID number to find out if the phone is eligible.    
 * [Official page](http://www.motorola.com/us/moto-g-pdp-1/Moto-G/moto-g-pdp.html)
 
 
