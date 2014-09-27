@@ -9,6 +9,9 @@ and use a connection string like the following:
 ``## 1.5 How do I compile the Android Uploader With Eclipse:``
 https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-use-eclipse-to-compile%3F
 
+`## 2 How do I compile the android uploader with Android Studio:`
+https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-work-with-Android-Studio
+
 `## 2. Need mongodb then type:`
 npm install mongodb   (even if you access mongodb remotely you will still need the commands locally)
 
