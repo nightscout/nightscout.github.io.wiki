@@ -6,6 +6,9 @@ If your mongodb instance requires a user name and password edit the database_con
 and use a connection string like the following:
 "url": "mongodb://adminuser:adminpassword@mydbacct.mongolab.com:port/dbname"
 
+``## 1.5 How do I compile the Android Uploader With Eclipse:``
+https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-use-eclipse-to-compile%3F
+
 `## 2. Need mongodb then type:`
 npm install mongodb   (even if you access mongodb remotely you will still need the commands locally)
 
