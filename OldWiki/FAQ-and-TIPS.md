@@ -12,13 +12,13 @@ https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-use-eclipse-to-
 `## 2 How do I compile the android uploader with Android Studio:`
 https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-work-with-Android-Studio
 
-`## 2. Need mongodb then type:`
+`## 2.5 Need mongodb then type:`
 npm install mongodb   (even if you access mongodb remotely you will still need the commands locally)
 
 `## 3. Need socket.io then type:`
 npm install socket.io  (Due to things like repository issues you might need this manual install)
 
-`## 3. Getting an error about node-static then type:`
+`## 3.5 Getting an error about node-static then type:`
 npm install node-static
 
 `## 4. Wondering about connecting your android device to your dexcom:`
@@ -33,6 +33,8 @@ The Necroscope loves robomongo http://robomongo.org/
 `## 7. Nightscout seems to be working but no data is showing in the charts:`
 Is the date on your dexcom receiver set correctly? It might not be.
 
+`## 8. When hosting on other platforms then azure, here is how to auto restart node:`
+https://github.com/nightscout/nightscout.github.io/wiki/Restart-Node.js-automatically
 
 BOWER NOTES: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install".  Bower install requires GIT to be in your path.
 Install git if you don't have it and follow this guide. http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
