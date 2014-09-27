@@ -4,6 +4,8 @@ Welcome to the Nightscout Developer Wiki!
 
 [Outstanding User Discussion Forums] (http://www.nightscout.info/forum/)
 
+{What do the blue dots mean?] https://github.com/nightscout/nightscout.github.io/wiki/Blue-Dots
+
 [Can I sell Nightscout?] (https://github.com/nightscout/nightscout.github.io/wiki/Can-I-sell-Nightscout%3F)
 
 [How Do I Use Eclipse To Create The APK](https://github.com/nightscout/nightscout.github.io/wiki/How-do-I-use-eclipse-to-compile%3F)
