@@ -2,7 +2,7 @@ Welcome to the Nightscout Developer Wiki!
 
 [Resource For Beginners to install NightScout] (http://go.nightscout.info/)
 
-[Frequently Asked Developer Questions] (https://github.com/nightscout/nightscout.github.io/wiki/FAQ-and-TIPS)
+[Frequently Asked Developer Questions] (https://github.com/nightscout/nightscout.github.io/wiki/FAQ-AND-TIPS-FOR-DEVELOPERS)
 
 [What do the blue dots mean?] (https://github.com/nightscout/nightscout.github.io/wiki/Blue-Dots)
 
