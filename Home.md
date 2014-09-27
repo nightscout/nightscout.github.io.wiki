@@ -20,6 +20,8 @@ Welcome to the Nightscout Developer Wiki!
 
 [Want to be a nightscout developer] (So-you-want-to-help-code?)
 
+[Frequently Asked Developer Questions] (https://github.com/nightscout/nightscout.github.io/wiki/FAQ-and-TIPS)
+
 [Wish List](Wish-List)
 
 Nightscout is getting easier to use keep up the great work!  If you are having trouble with 
