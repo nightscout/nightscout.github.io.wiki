@@ -1,6 +1,6 @@
 Welcome to the Nightscout Developer Wiki!
 
-[Resource For Users to Get Started with NightScout] (http://go.nightscout.info/)
+[Resource For Users to install NightScout] (http://go.nightscout.info/)
 
 [Outstanding User Discussion Forums] (http://www.nightscout.info/forum/)
 
