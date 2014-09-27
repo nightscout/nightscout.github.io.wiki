@@ -21,3 +21,6 @@ you home network and right off the bat it gives you everything you need for nigh
 cloud run through your own home wifi. You can get a rasberry pi for a one time cost of $35.00.  All
 we need is a nightscout/linux bundle image for the raspberry. Please remember hosting at home is
 only an option for extreme engineers right now.  -Necroscope
+
+ITEM THREE:  More wearables like the google glass and the Apple iWatch
+https://github.com/nightscout/nightscout.github.io/wiki/Wearables
