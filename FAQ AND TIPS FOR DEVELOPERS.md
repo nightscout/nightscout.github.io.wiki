@@ -1,4 +1,4 @@
-``## 0. Where is the old quickstart guide it had handy comments:``
+``## 0. Where is the old quickstart guide it had handy developer comments:``
 [Right here >>The Quick Start Guide (Old Version)](https://docs.google.com/document/d/1RP-0KAX0Z46iGmShBdygY7_vQN1d-xEgtK_dSsjCA20/edit?pli=1)
 
 ``## 1. Authentication:``
