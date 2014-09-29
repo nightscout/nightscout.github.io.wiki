@@ -24,7 +24,7 @@ npm install node-static
 `## 4. Wondering about connecting your android device to your dexcom:`
 Try a micro USB OTG to USB cable adapter
 
-`## 5. Heard about getting your blood glucose on the pebble watch:`
+`## 5. Heard about getting your blood glucose on the pebble watch and want to see the code:`
 Check out this link https://github.com/jasoncalabrese/cgm-pebble
 
 `## 6. How can I see and change my data in mongodb, I would like to add finger sticks:`
