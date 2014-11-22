@@ -40,3 +40,4 @@
 * Android wear
 * Improved Google Analyitics
 * Activity data
+* Clean up old dev-documentation that is floating around (github wiki, github.io page, etc).
