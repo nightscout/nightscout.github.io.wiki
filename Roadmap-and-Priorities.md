@@ -14,6 +14,7 @@
 * QR code or similar to get connection strings into the uploader (https://github.com/nightscout/android-uploader/issues/74)
 * Alarm thresholds (https://github.com/nightscout/cgm-remote-monitor/issues/271)
 * Treatment entry apps (Pebble and phone)
+* Extend Treatment Entry Form (https://github.com/nightscout/cgm-remote-monitor/pull/228)
 
 # Priorities:
 * @bewest: MQTT, Unit tests, Auth, Research opt-in, Alarm thresholds
@@ -23,6 +24,7 @@
 * @danamlewis: Research opt-in; Auth; treatment entry apps
 * @jimsiff: Easier deploy options (Azure and Heroku buttons)
 * @trhodeos: MQTT (deltas)
+* @jasoncalabrese: MQTT, Care Portal (extend treatment form, treatment editing), Alarm thresholds, Deploy to Heroku (with codeship and use of personal forks)
 
 # Backlog:
 * Camping mode
