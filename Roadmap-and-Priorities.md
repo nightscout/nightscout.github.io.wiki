@@ -27,7 +27,7 @@
 * @jasoncalabrese: MQTT, Care Portal (extend treatment form, treatment editing), Alarm thresholds, Deploy to Heroku (with codeship and use of personal forks)
 
 # Backlog:
-* Two way texting to nighscout. Cheap phone text: "what is Mark's blood glucose". System "it is 155".  Assigned to Necroscope. This way people who can't afford a bunch of smart phones with a web browser can use a dumb phone with texting capability to see blood glucose values.
+* Two way texting to nighscout. Cheap phone text: "what is Mark's blood glucose". System "it is 155".  This way families around the world who can't afford a bunch of smart phones with web browsers can use a dumb phone with texting capability to see blood glucose values.  Assigned to the Necroscope. 
 * Camping mode
 * Notifications (SMS / push)
 * On initial startup, go straight to settings / install wizard
