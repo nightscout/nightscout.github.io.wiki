@@ -45,4 +45,4 @@
 * Activity data
 * Clean up old dev-documentation that is floating around (github wiki, github.io page, etc).
 
- >>>>>>>Attention this list is patent pending...no patent trolls allowed<<<<<<<<
+ >>>>>>>Attention this list is patent pending...no patent trolls allowed.
