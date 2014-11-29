@@ -24,7 +24,7 @@
 * @danamlewis: Research opt-in; Auth; treatment entry apps
 * @jimsiff: Easier deploy options (Azure and Heroku buttons)
 * @trhodeos: MQTT (deltas)
-* @jasoncalabrese: MQTT, Care Portal (extend treatment form, treatment editing), Alarm thresholds, Deploy to Heroku (with codeship and use of personal forks)
+* @jasoncalabrese: Care Portal (extend treatment form, treatment editing), Camping Mode, Android Wear, Alarm thresholds
 
 # Backlog:
 * Two way texting to nighscout. Cheap phone text: "what is Mark's blood glucose". System "it is 155".  This way families around the world who can't afford a bunch of smart phones with web browsers can use a dumb phone with texting capability to see blood glucose values.  Assigned to the Necroscope. 
