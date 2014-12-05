@@ -16,6 +16,7 @@
 * Treatment entry apps (Pebble and phone)
 * Extend Treatment Entry Form (https://github.com/nightscout/cgm-remote-monitor/pull/228)
 * iOS Native Viewer App (https://github.com/nightscout/ios-monitor)
+ * 	APNS feasibility, implementation options
 
 # Priorities:
 * @bewest: MQTT, Unit tests, Auth, Research opt-in, Alarm thresholds
