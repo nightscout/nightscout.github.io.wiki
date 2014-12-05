@@ -15,6 +15,7 @@
 * Alarm thresholds (https://github.com/nightscout/cgm-remote-monitor/issues/271)
 * Treatment entry apps (Pebble and phone)
 * Extend Treatment Entry Form (https://github.com/nightscout/cgm-remote-monitor/pull/228)
+* iOS Native Viewer App (https://github.com/nightscout/ios-monitor)
 
 # Priorities:
 * @bewest: MQTT, Unit tests, Auth, Research opt-in, Alarm thresholds
@@ -25,6 +26,7 @@
 * @jimsiff: Easier deploy options (Azure and Heroku buttons)
 * @trhodeos: MQTT (deltas)
 * @jasoncalabrese: Care Portal (extend treatment form, treatment editing), Camping Mode, Android Wear, Alarm thresholds
+* @hackingtype1: iOS App
 
 # Backlog:
 * Two way texting to nighscout. Cheap phone text: "what is Mark's blood glucose". System "it is 155".  This way families around the world who can't afford a bunch of smart phones with web browsers can use a dumb phone with texting capability to see blood glucose values.  Assigned to the Necroscope. 
@@ -33,7 +35,6 @@
 * On initial startup, go straight to settings / install wizard
 * Easier deploy options
  * 	Make sure they are compatible with upgrade & support responsibilities
-* Native iOS monitor app
 * Re-organize D3 code to be modular
 * Redesign app to be more responsive
 * Android uploader graph UI: webview, or something else?
