@@ -33,6 +33,7 @@
 * Two way texting to nighscout. Cheap phone text: "what is Mark's blood glucose". System "it is 155".  This way families around the world who can't afford a bunch of smart phones with web browsers can use a dumb phone with texting capability to see blood glucose values.  Assigned to the Necroscope. 
 * Camping mode
 * Notifications (SMS / push)
+* Support for Accessibility like JAWS or screen readers. Enable those wit disabilities to use Nightscout,
 * On initial startup, go straight to settings / install wizard
 * Easier deploy options
  * 	Make sure they are compatible with upgrade & support responsibilities
