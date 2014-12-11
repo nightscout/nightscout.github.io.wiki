@@ -46,6 +46,6 @@
 * Android wear
 * Improved Google Analyitics
 * Activity data
-* Make nightscout.info install guide printable either via css style sheet or a wordpress plugin. It is long
+* Make nightscout.info install guide printable either via a css style sheet or a wordpress plugin. It is long
   install people should be able to print out a section or the whole thing if needed. Make a print button.
 * Clean up old dev-documentation that is floating around (github wiki, github.io page, etc).
