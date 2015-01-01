@@ -8,3 +8,11 @@ These steps where tested with Linux and Windows.  It is as simple as ABC
 3. C) To see if it is running type:  forever list
 
 The github respository for forever is: https://github.com/nodejitsu/forever  
+
+
++++
+Hi,
+I found an ALTERNATIVE way to autorestart the server, which gives more control and a web interface to see the status. It's also pretty easy to install and use:
+1. Type: sudo npm install -g pm2
+2. cd into the nightscout directory and type: pm2 start server.js
+3. To see if it's running, use the web interface (same as your webserver address and port 9615), or pm2 status
