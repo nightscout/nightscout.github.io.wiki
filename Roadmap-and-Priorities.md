@@ -11,8 +11,6 @@
 * Medtronic Uploader (https://github.com/nightscout/android-uploader/issues/77)
 * Native Android monitor
  * 	What goes into android-uploader vs. a new monitor app?
-* QR code or similar to get connection strings into the uploader (https://github.com/nightscout/android-uploader/issues/74)
-* Alarm thresholds [#271](https://github.com/nightscout/cgm-remote-monitor/issues/271), [#305](https://github.com/nightscout/cgm-remote-monitor/pull/305)
 * Treatment entry apps (Pebble and phone)
 * iOS Native Viewer App (https://github.com/nightscout/ios-monitor)
  * 	APNS feasibility, implementation options
