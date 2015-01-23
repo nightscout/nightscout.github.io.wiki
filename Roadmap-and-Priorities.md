@@ -25,7 +25,7 @@
 * @danamlewis: Research opt-in; Auth; treatment entry apps
 * @jimsiff: Easier deploy options (Azure and Heroku buttons)
 * @trhodeos: MQTT (deltas)
-* @jasoncalabrese: Alarm thresholds, Remote Android Monitor (with Android Wear/Pebble), Care Portal (treatment editing)
+* @jasoncalabrese: Care Portal Temp Basal and Combo/Extended Basal, options to enable IOB and RAW in mainline, Care Portal (treatment editing), Remote Android Monitor (with Android Wear/Pebble)
 * @hackingtype1: iOS App
 
 # Backlog:
