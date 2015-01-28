@@ -50,5 +50,5 @@ You need to restart your command prompt window.
 
 You should now be able to enter bower commands.
 
-
+Check out: https://github.com/nightscout/nightscout.github.io/wiki/So-you-want-to-help-code
 ///////////////////////////////////////////////////////////////////////////////////////////////////
