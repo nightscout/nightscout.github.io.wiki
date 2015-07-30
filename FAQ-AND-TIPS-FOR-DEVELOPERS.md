@@ -36,6 +36,9 @@ Is the date on your dexcom receiver set correctly? It might not be.
 `## 8. When hosting on other platforms then azure, here is how to auto restart node:`
 https://github.com/nightscout/nightscout.github.io/wiki/Restart-Node.js-automatically
 
+'##9.  Yes you can use visual studio with node.js:'
+https://github.com/necroscope/nodejstools
+
 BOWER NOTES: If you don't get a bower directory under node_modules: Bower may not have installed if so then type "npm install bower" followed by "bower install".  Bower install requires GIT to be in your path.
 Install git if you don't have it and follow this guide. http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
 
