@@ -24,3 +24,5 @@ only an option for extreme engineers right now.  -Necroscope
 
 ITEM THREE:  More wearables like the google glass and the Apple iWatch
 https://github.com/nightscout/nightscout.github.io/wiki/Wearables
+
+ITEM Four: Flag a specific uploader so that if you have two different uploaders, such as a standard NS setup and a backup xDrip rig, you could easily decipher which up-loader rig you are viewing on the NS website.  Perhaps just add this data to the hover-over popup.
