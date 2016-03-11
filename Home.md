@@ -1,6 +1,6 @@
 Welcome to the Nightscout Developer Wiki!
 
-[Resource For Beginners to install NightScout] (http://go.nightscout.info/)
+
 
 [Frequently Asked Developer Questions] (https://github.com/nightscout/nightscout.github.io/wiki/FAQ-AND-TIPS-FOR-DEVELOPERS)
 
@@ -23,6 +23,8 @@ Welcome to the Nightscout Developer Wiki!
 [Want to be a nightscout developer] (So-you-want-to-help-code?)
 
 [Roadmap] (https://github.com/nightscout/nightscout.github.io/wiki/Roadmap-and-Priorities)
+
+[Resource For Beginners to install NightScout] (http://go.nightscout.info/)
 
 [Wish List](Wish-List)
 
