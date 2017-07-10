@@ -20,7 +20,7 @@ Welcome to the Nightscout Developer Wiki!
 
 [Error Messages & Solutions](Error-Messages-and-Solutions)
 
-[Want to be a nightscout developer] (So-you-want-to-help-code?)
+[Want to be a nightscout developer] (https://github.com/nightscout/nightscout.github.io/wiki/So-you-want-to-help-code)
 
 [Roadmap] (https://github.com/nightscout/nightscout.github.io/wiki/Roadmap-and-Priorities)
 
