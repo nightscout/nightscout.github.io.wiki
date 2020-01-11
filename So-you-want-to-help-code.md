@@ -6,7 +6,7 @@ The best way to get started is to fork a copy of the branch you wish to work on.
 and when you get something done you want to share, file an issue under the parent or master repository
 with a link to your code. Please also see the instruction on this wiki for creating a pull request.
 You can also put the code in https://gist.github.com/ for people to look at. 
-There is a private google group only for developers called nightscout-core dev.  To become a member join the facebook group "cgm in the cloud" and request membership. 
+There is a Discord group https://discord.gg/zg7CvCQ where you can discuss development.
 
 TIP ONE:
 You will need a local install of Node.js, Java, Mongodb and Android studio (or eclipse).  
